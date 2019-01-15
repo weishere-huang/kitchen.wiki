@@ -16,7 +16,7 @@
 | position| String|职位| 否 |
 | account| String|员工账号| 是 |
 | password| String|员工密码| 是 |
-|
+
 
 `输出数据示例`
 ```
@@ -33,7 +33,7 @@
 ---
 
 ## 2、修改员工信息接口
-请求地址 :http://192.168.1.166:8080/employee/update
+请求地址 : /employee/update
 
 请求类型：POST
 
@@ -42,30 +42,14 @@
 |入参| 数据类型| 描述 | 可空|
 |--|--|--|--|
 | id | Long|员工id| 否 |
-| employeeNo| String|员工编号| 否 |
 | name| String|员工姓名| 否 |
 | gender| Integer |性别id| 否 |
 | birthday| Date|生日| 否 |
 | phone| String|电话| 否 |
 | position| String|职位| 否 |
-| organizeCode| String|所属组织代码| 是 |
-| organizationName| String|所属组织名称| 是 |
-| enterpriseId| Long |所在企业id| 是 |
-| workType| String|工作性质| 是 |
-| entryTime| Date |入职时间| 否 |
-| email| String|用户邮箱| 否 |
-| marital| Integer |婚姻状况| 是 |
-| idCardNo| String|身份证号| 是 |
-| workingYears| Integer |工作年限| 是 |
-| height| Integer |身高| 是 |
-| nativePlace| String|籍贯| 是 |
-| nationality| String|国籍| 是 |
-| postalAddress| String|通讯地址| 是 |
-| graduateSchool| String|毕业院校| 是 |
-| degree| String|最高学历| 是 |
-| img| String|用户照片| 是 |
-| qualificationInfo| String|资质证书相关信息（一个对象集合json字符串，对象中字段为：name、img）| 是 |
-| roleId| Long |角色id| 否 |
+| account| String|员工账号| 是 |
+| password| String|员工密码| 是 |
+
 
 `输出数据示例`
 ```
@@ -82,7 +66,7 @@
 ---
 
 ## 3、禁用/启用员工接口
-请求地址 :http://192.168.1.166:8080/employee/enableOrDisable
+请求地址: /employee/enableOrDisable
 
 请求类型：POST
 
@@ -108,7 +92,7 @@
 ---
 
 ## 4、获取员工列表接口
-请求地址 :http://192.168.1.166:8080/employee/findEmployeeList
+请求地址: /employee/findEmployeeList
 
 请求类型：GET
 
@@ -217,10 +201,6 @@
 | name| String |员工姓名|
 | phone| String |员工电话|
 | userName| String |用户名|
-| organizeCode| String |所属组织代码|
-| organizationName| String |组织名称|
-| position| String |职位|
-| entryTime| Date |入职时间|
 | state| Integer |状态（0：正常 -1：删除）|
 
 ---
@@ -242,36 +222,7 @@
     "code":200,
     "msg":"成功",
     "data":{
-        "birthday":"1996-06-07T16:00:00.000+0000",
-        "graduateSchool":"四川师范大学",
-        "gmtModified":"2018-11-13T08:10:29.000+0000",
-        "img":"e:/photo/img.img",
-        "gender":1,
-        "idCardNo":"511602199606081312",
-        "workingYears":3,
-        "employeeNo":"s01",
-        "organizeCode":"1000",
-        "id":143,
-        "state":-1,
-        "email":"1305028@qq.com",
-        "height":180,
-        "organizationName":"长虹智能制造",
-        "roleId":94,
-        "degree":"本科",
-        "gmtCreate":"2018-11-13T08:10:29.000+0000",
-        "userName":"user89228",
-        "qualificationInfo":"[{"name":"设备使用说明书1","img":"img/img1"},{"img":"img/img2","name":"设备使用说明书2"},{"img":"img/img3","name":"设备使用说明书3"}]",
-        "marital":1,
-        "entryTime":"2018-11-12T16:00:00.000+0000",
-        "postalAddress":"成都市青羊区",
-        "nationality":"中国",
-        "phone":"13344445555",
-        "name":"张三",
-        "workType":null,
-        "roleName":"超级管理员",
-        "nativePlace":"四川",
-        "position":"java技术员",
-        "enterpriseId":null
+       
     }
 }
 
@@ -284,25 +235,6 @@
 | birthday| Date|生日|
 | phone| String|电话|
 | position| String|职位|
-| organizeCode| String|所属组织代码|
-| organizationName| String|所属组织名称|
-| enterpriseId| Long |所在企业id|
-| workType| String|工作性质|
-| entryTime| Date |入职时间|
-| email| String|用户邮箱|
-| marital| Integer |婚姻状况|
-| idCardNo| String|身份证号|
-| workingYears| Integer |工作年限|
-| height| Integer |身高|
-| nativePlace| String|籍贯|
-| nationality| String|国籍|
-| postalAddress| String|通讯地址|
-| graduateSchool| String|毕业院校|
-| degree| String|最高学历|
-| img| String|用户照片|
-| qualificationInfo| String|资质证书相关信息（一个对象集合json字符串，对象中字段为：name、img）|
-| roleId| Long |角色id|
-| userName| String |用户名|
 ---
 
 ## 6、根据员工编号、姓名、手机号、部门、岗位模糊查询
@@ -416,9 +348,3 @@
 | name| String |员工姓名|
 | phone| String |员工电话|
 | userName| String |用户名|
-| organizeCode| String |所属组织代码|
-| organizationName| String |组织名称|
-| position| String |职位|
-| entryTime| Date |入职时间|
-| state| Integer |状态（0：正常 -1：删除）|
----
