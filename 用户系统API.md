@@ -1,10 +1,60 @@
-# 用户资料修改
-**请求地址** /api-usesr/information
+### 用户资料修改
+**请求地址** /api-usesr/update
 
-|入参  |数据类型|    描述        | 非空  |
+请求类型：post
+
+`入参列表`
+
+|入参  |数据类型| 描述 | 非空  |
 |--|--|--|--|
-| userId |  long |  用户ID  |  false|
-|--|--|--|--|
+| userId |long |用户ID|false|
 |headPhoto|String|头像|true|
+|nickname|String|昵称|true|
+|name|String|姓名|false|
+|sex|int|性别|false|
+birthday|Date|生日|false
+state|int|状态|false
 
+`出参列表`
+
+出参|数据类型|描述
+--|--|--
+无|
+
+### 用户详细资料查看
+**请求地址**/api-usesr/information
+
+请求类型：get
+
+`入参列表`
+
+入参|数据类型|描述|非空
+|--|--|--|--|
+userId|long|用户ID|false
+
+`出参列表`
+
+|出参|数据类型|描述|
+--|--|---|
+|headPhoto|String|头像|
+|nickname|String|昵称|
+|name|String|姓名|
+|sex|int|性别|
+birthday|Date|生日|
+state|int|状态|
+
+### 用户绑定设备
+
+**请求地址：**/api-user/deviceBindding
+
+请求类型：post
+
+`入参列表`
+
+|入参|数据类型|描述|非空|
+|--|--|--|--|
+|userId|long|用户ID|false|
+|deviceCode|String|设备编号|false
+|deviceName|String|设备名称|false
+|state|int|状态|false
 
