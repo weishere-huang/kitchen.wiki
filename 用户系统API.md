@@ -15,6 +15,16 @@
 birthday|Date|生日|false
 state|int|状态|false
 
+`输出示例`
+
+```
+{
+  "code":200,
+  "msg":"成功"，
+  "data":null
+}
+```
+
 `出参列表`
 
 出参|数据类型|描述
@@ -32,10 +42,31 @@ state|int|状态|false
 |--|--|--|--|
 userId|long|用户ID|false
 
+`输出示例`
+
+```
+{
+  "code":200，
+  "msg":"成功"，
+  "data":[
+       {
+         "userId":110,
+         "headImg":"img",
+         "nickName":"小甜甜",
+         "fullName":"张丽"，
+         "gender":"女"
+         "birthday":"1998-10-10"
+         "state":"1"
+     }
+  ]
+}
+```
+
 `出参列表`
 
 |出参|数据类型|描述|
 --|--|---|
+|userId|long|用户ID|
 |headImg|String|头像|
 |nickName|String|昵称|
 |name|String|姓名|
@@ -57,4 +88,22 @@ state|int|状态|
 |deviceNo|String|设备编号|false
 |deviceName|String|设备名称|false
 |state|int|状态|false
+
+`输出示例`
+
+```
+{
+  "code":200,
+  "msg":"成功"，
+  "data":null
+}
+```
+
+`出参列表`
+
+|出参|数据类型|描述|
+|--|--|--|
+|无
+
+
 
