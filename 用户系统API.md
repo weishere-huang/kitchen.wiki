@@ -8,10 +8,10 @@
 |入参  |数据类型| 描述 | 非空  |
 |--|--|--|--|
 | userId |long |用户ID|false|
-|headPhoto|String|头像|true|
-|nickname|String|昵称|true|
-|name|String|姓名|false|
-|sex|int|性别|false|
+|headImg|String|头像|true|
+|nickName|String|昵称|true|
+|fullName|String|姓名|false|
+|gender|int|性别|false|
 birthday|Date|生日|false
 state|int|状态|false
 
@@ -36,10 +36,10 @@ userId|long|用户ID|false
 
 |出参|数据类型|描述|
 --|--|---|
-|headPhoto|String|头像|
-|nickname|String|昵称|
+|headImg|String|头像|
+|nickName|String|昵称|
 |name|String|姓名|
-|sex|int|性别|
+|gender|int|性别|
 birthday|Date|生日|
 state|int|状态|
 
@@ -54,7 +54,7 @@ state|int|状态|
 |入参|数据类型|描述|非空|
 |--|--|--|--|
 |userId|long|用户ID|false|
-|deviceCode|String|设备编号|false
+|deviceNo|String|设备编号|false
 |deviceName|String|设备名称|false
 |state|int|状态|false
 
