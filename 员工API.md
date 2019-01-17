@@ -15,7 +15,7 @@
 | birthday| Date|生日| 否 |
 | phone| String|电话| 否 |
 | position| String|职位| 否 |
-
+| account| String|员工账号| 否 |
 
 `输出数据示例`
 ```
@@ -47,7 +47,7 @@
 | birthday| Date|生日| 否 |
 | phone| String|电话| 否 |
 | position| String|职位| 否 |
-
+| account| String|员工账号| 否 |
 
 `输出数据示例`
 ```
@@ -126,6 +126,7 @@
 | birthday| Date|生日|
 | phone| String|电话|
 | position| String|职位|
+| account| String|员工账号| 否 |
 ---
 
 ## 5、根据员工编号、姓名、手机号、部门、岗位模糊查询
@@ -138,8 +139,8 @@
 |入参| 数据类型| 描述 | 可空|
 |--|--|--|--|
 | condition| String|查询条件| 是 |
-| page|Long|第几页，从1开始，为-1时查询出所有| 是 |
-| size|Long|每页显示多少条| 是 |
+| currentPage|Long|第几页，从1开始，为-1时查询出所有| 是 |
+| pageSize|Long|每页数量| 是 |
 
 `输出数据示例`
 ```
