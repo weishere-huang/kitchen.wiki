@@ -9,13 +9,12 @@
 
 |入参| 数据类型| 描述 | 可空|
 |--|--|--|--|
+| employeeNo| String|员工编号| 否 |
 | name| String|员工姓名| 否 |
 | gender| Integer |性别id| 否 |
 | birthday| Date|生日| 否 |
 | phone| String|电话| 否 |
 | position| String|职位| 否 |
-| account| String|员工账号| 否 |
-| password| String|员工密码| 否 |
 
 
 `输出数据示例`
@@ -26,9 +25,14 @@
     "data":null
 }
 
+```
+|出参| 数据类型| 描述 |
+|--|--|--|
+| 无| ||
+---
 
 ## 2、修改员工信息接口
-请求地址 : /employee/update
+请求地址 :http://192.168.1.166:8080/employee/update
 
 请求类型：POST
 
@@ -37,13 +41,12 @@
 |入参| 数据类型| 描述 | 可空|
 |--|--|--|--|
 | id | Long|员工id| 否 |
+| employeeNo| String|员工编号| 否 |
 | name| String|员工姓名| 否 |
 | gender| Integer |性别id| 否 |
 | birthday| Date|生日| 否 |
 | phone| String|电话| 否 |
 | position| String|职位| 否 |
-| account| String|员工账号| 是 |
-| password| String|员工密码| 是 |
 
 
 `输出数据示例`
@@ -51,9 +54,7 @@
 {
     "code":200,
     "msg":"成功",
-    "data":{
-
-           }
+    "data":null
 }
 
 ```
@@ -63,7 +64,7 @@
 ---
 
 ## 3、修改员工状态
-请求地址: /employee/updatestate
+请求地址 : /employee/updatestate
 
 请求类型：POST
 
@@ -71,8 +72,8 @@
 
 |入参| 数据类型| 描述 | 可空 |
 |--|--|--|--|
-| userId | Long |员工id| 否 |
-| enableOrDisable | Integer|0代表正常 1代表禁用| 否 |
+| employeeId | String |员工id| 否 |
+| state | Integer| 0代表正常 1代表禁用| 否 |
 
 `输出数据示例`
 ```
@@ -88,9 +89,8 @@
 | 无| ||
 ---
 
-
 ## 4、查询员工详细信息接口
-请求地址 :/employee/selectOne
+请求地址 : /employee/findOne
 
 请求类型：GET
 
@@ -106,7 +106,14 @@
     "code":200,
     "msg":"成功",
     "data":{
-       
+        "birthday":"1996-06-07T16:00:00.000+0000",
+        "graduateSchool":"四川师范大学",
+        "gmtModified":"2018-11-13T08:10:29.000+0000",
+        "img":"e:/photo/img.img",
+        "gender":1,
+        "idCardNo":"511602199606081312",
+        "workingYears":3,
+        "employeeNo":"s01",
     }
 }
 
@@ -122,7 +129,7 @@
 ---
 
 ## 5、根据员工编号、姓名、手机号、部门、岗位模糊查询
-请求地址: /employee/search
+请求地址 : /employee/search
 
 请求类型：GET
 
@@ -136,7 +143,6 @@
 
 `输出数据示例`
 ```
-`
 {
     "code":200,
     "msg":"成功",
@@ -224,7 +230,7 @@
         "first":true
     }
 }
-`
+
 ```
 |出参| 数据类型| 描述 |
 |--|--|--|
@@ -233,3 +239,9 @@
 | name| String |员工姓名|
 | phone| String |员工电话|
 | userName| String |用户名|
+| organizeCode| String |所属组织代码|
+| organizationName| String |组织名称|
+| position| String |职位|
+| entryTime| Date |入职时间|
+| state| Integer |状态（0：正常 -1：删除）|
+---
