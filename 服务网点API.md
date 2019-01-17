@@ -9,7 +9,7 @@
 |入参| 数据类型| 描述 | 可空|
 |--|--|--|--|
 | title | String | 网点名称 | 否 |
-| areas | String | 网点地址 | 否 |
+| areaCode | String | 网点地区 | 否 |
 | address | String | 网点地址 | 否 |
 | phone | String | 服务电话 | 否 |
 | workingHours| String | 工作时间 | 否 |
@@ -30,7 +30,7 @@
 ---
 
 ## 2、修改服务网点
-请求地址 :http://192.168.1.166:8080/role/add
+请求地址 :/serviceNet/update
 
 请求类型：POST
 
@@ -40,7 +40,7 @@
 |--|--|--|--|
 | id | Long | 网点ID | 否 |
 | title | String | 网点名称 | 否 |
-| areas | String | 网点地址 | 否 |
+| areaCode | String | 网点地址 | 否 |
 | address | String | 网点地址 | 否 |
 | phone | String | 服务电话 | 否 |
 | workingHours| String | 工作时间 | 否 |
@@ -96,8 +96,8 @@
 
 |入参| 数据类型| 描述 | 可空|
 |--|--|--|--|
-| page | Integer | 第几页，从1开始，为-1时查询出所有 | 否 |
-| size | Integer | 每页条目数 | 否 |
+| currentPage| Integer | 第几页，从1开始，为-1时查询出所有 | 否 |
+| pageSize| Integer | 每页条目数 | 否 |
 
 `输出数据示例`
 ```
