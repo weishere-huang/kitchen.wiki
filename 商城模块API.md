@@ -202,3 +202,16 @@ itemId|long|食材ID|true
 |出参|数据类型|描述|
 |--|--|--|
 无|
+
+### 添加销售区域
+
+**请求地址：**/api-mall/addSale
+
+**请求方式：**post
+
+|入参|数据类型|描述|非空
+|--|--|--|--|
+name|String|销售区域名称|true
+saleTerritory|long|销售区域Id|true
+areaCode|String|行政区域编码|true
+
