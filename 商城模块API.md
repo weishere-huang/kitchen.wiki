@@ -6,7 +6,6 @@
 
 `入参方式`
 
-```
 入参|数据类型|描述|非空
 |--|--|--|--|
 userId|long|用户ID|true
@@ -17,7 +16,6 @@ itemPrise|int|价格|true
 itemWeight|int|重量true
 cartState|int|购物车状态|true
 
-```
 
 `输出示例`
 
