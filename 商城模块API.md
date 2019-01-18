@@ -28,7 +28,7 @@ cartState|int|购物车状态|true
 `出参列表`
 
 入参|数据类型|描述|
-|--|--|--|--|
+|--|--|--|
 userId|long|用户ID|
 itemId|long|食材ID|
 number|int|数量|
