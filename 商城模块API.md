@@ -209,9 +209,40 @@ itemId|long|食材ID|true
 
 **请求方式：**post
 
+`入参列表`
+
 |入参|数据类型|描述|非空
 |--|--|--|--|
 name|String|销售区域名称|true
 saleTerritory|long|销售区域Id|true
 areaCode|String|行政区域编码|true
 
+`出参列表`
+|出参|数据类型|描述|
+|无
+
+### 销售区域列表
+
+**请求地址：**/api-mall/saleList
+
+**请求方式：**get
+
+`入参列表`
+
+|入参|数据类型|描述|非空|
+|--|--|--|--|
+|无
+
+`输出示例`
+
+```
+```
+
+`出参列表`
+
+|入参|数据类型|描述|
+|--|--|--|
+name|String|销售区域名称|
+saleTerritory|long|销售区域Id|
+areaCode|String|行政区域编码|
+areaName|String|行政区名
