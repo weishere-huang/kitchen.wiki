@@ -13,7 +13,7 @@ itemId|long|食材ID|true
 number|int|数量|true
 itemName|string|食材名称|true
 itemPrise|int|价格|true
-itemWeight|int|重量true
+itemWeight|int|重量|true
 cartState|int|购物车状态|true
 
 
