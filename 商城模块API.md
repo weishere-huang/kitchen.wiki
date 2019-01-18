@@ -63,3 +63,115 @@ itemName|string|食材名称|
 itemPrise|int|价格|
 itemWeight|int|重量
 cartState|int|购物车状态|
+
+`删除购物车`
+
+`入参列表`
+
+|入参|数据类型|描述|非空|
+|--|--|--|--|
+cartId|long|购物车ID|true
+userId|long|用户ID|true
+
+`输出示例`
+
+```
+
+```
+
+`出参列表`
+
+|出参|数据类型|描述|
+|--|--|--|
+|无|
+
+### 添加食材分类
+
+**请求地址：**/api-mall/addItemCate
+
+**请求方式：**post
+
+`入参列表`
+
+|入参|数据类型|描述|非空
+|--|--|--|--|
+cateName|String|分类名称|true
+cateImg|String|分类图片|true
+state|int|状态|true
+
+`输出示例`
+
+```
+```
+
+{
+  "code":"200",
+  "msg":"成功",
+  "data":"null"
+}
+
+|出参|数据类型|描述|
+|--|--|--|
+|无|
+
+### 食材列表
+
+**请求地址：**/api-mall/showItem
+
+**请求方式：**get
+
+|入参|数据类型|描述|true|
+|无|
+
+`输出示例`
+
+```
+{
+   "code":200,
+   "msg":"成功"
+   "data":[]
+}
+```
+
+`出参列表`
+
+|出参|数据类型|描述|
+|--|--|--|
+|itemCate|String|食材分类
+itemName|String|食材名称
+itemImg|String|食材图片
+itemPrise|int|价格
+itemWeight|int|重量
+
+### 食材详情
+
+**请求地址：**/api-mall/itemInfo
+
+**请求方式：**get
+
+|入参|数据类型|描述|非空
+itemId|long|食材ID|true
+state|int|状态|true
+
+`输出示例`
+
+```
+  "code":200,
+  "msg":"成功"
+  "data":[]
+```
+
+`出参列表`
+
+|出参|数据类型|描述|
+|--|--|--|
+|itemCate|String|食材分类
+itemName|String|食材名称
+itemImg|String|食材图片
+itemPrise|int|价格
+itemWeight|int|重量
+itemSpec|String|配菜配料
+cookingTime|Date|烹饪时间
+spicy|int|辣度参考
+des|String|详情描述
+
