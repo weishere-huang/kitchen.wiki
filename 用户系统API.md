@@ -37,7 +37,7 @@
         "nickName": "炼狱茨木童子",
         "fullName": "福山润",
         "gender": 1,
-        "birthday": "2019-01-01 00:00:00",
+        "birthday": "2019-01-01",
         "gmtCreate": "2019-02-20 00:00:00",
         "gmtModified": "2019-02-20 10:56:45",
         "state": 0
