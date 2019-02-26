@@ -269,17 +269,17 @@
 |入参| 数据类型| 描述 | 可空| 
 |--|--|--|--|
 | id| Long | 食材id | 否 |
-| itemCate | String| 食材分类 | 否 |
-| itemName| String | 食材名称 | 否 |
-| itemImg  | String | 食材图片路径 | 否 |
-| itemPrice| int | 食材价格（单位：元） | 否 |
-| itemWeight |int| 食材重量 | 否 |
-| itemSpec |String | 配菜配料 | 否 |
-| cookingTime | int | 烹饪时长 | 否 |
-| spicy | int | 辣度参考 | 否 |
+| itemCate | String| 食材分类 | 是 |
+| itemName| String | 食材名称 | 是 |
+| itemImg  | String | 食材图片路径 | 是 |
+| itemPrice| int | 食材价格（单位：元） | 是 |
+| itemWeight |int| 食材重量 | 是 |
+| itemSpec |String | 配菜配料 | 是 |
+| cookingTime | int | 烹饪时长 | 是 |
+| spicy | int | 辣度参考 | 是 |
 | des |String | 详情描述 | 是 |
-| recommendType | String | 推荐类型（0：新品 1：推荐;","隔开 | 否 |
-| state | int | 状态（0：上架 -1：下架） | 否 |
+| recommendType | String | 推荐类型（0：新品 1：推荐;","隔开 | 是 |
+| state | int | 状态（0：上架 -1：下架） | 是 |
 
 `输入数据示例`
 ```
