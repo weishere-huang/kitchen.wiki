@@ -1,5 +1,5 @@
 ## 1、食材列表
-请求地址 :http://localhost:8861/api-mall/mallManage/itemLis
+请求地址 :http://localhost:8861/api-mall/mallManage/itemList
 
 请求类型：get
 
