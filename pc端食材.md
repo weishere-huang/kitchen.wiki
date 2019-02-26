@@ -259,3 +259,95 @@
 }
 ```
 ---
+## 4、食材修改
+请求地址 :http://localhost:8861/api-mall/mallManage/updateItem
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+| id| Long | 食材id | 否 |
+| itemCate | String| 食材分类 | 否 |
+| itemName| String | 食材名称 | 否 |
+| itemImg  | String | 食材图片路径 | 否 |
+| itemPrice| int | 食材价格（单位：元） | 否 |
+| itemWeight |int| 食材重量 | 否 |
+| itemSpec |String | 配菜配料 | 否 |
+| cookingTime | int | 烹饪时长 | 否 |
+| spicy | int | 辣度参考 | 否 |
+| des |String | 详情描述 | 是 |
+| recommendType | String | 推荐类型（0：新品 1：推荐;","隔开 | 否 |
+| state | int | 状态（0：上架 -1：下架） | 否 |
+
+`输入数据示例`
+```
+{
+        "id":12
+	"itemCate":"水产"
+	"itemName":"清蒸蟹"
+	"itemImg":"1123214"
+	"itemPrice":100
+	"itemWeight":1000
+	"itemSpec":"葱蒜姜"
+	"cookingTime":100
+	"spicy":1
+	"des":"吃的"
+	"recommendType":"0,1"
+	"state":0
+	
+}
+```
+`输出数据示例` 
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "id": 11,
+        "itemCate": "水产",
+        "itemName": "清蒸蟹",
+        "itemImg": "1123214",
+        "itemPrice": 100,
+        "itemWeight": 1000,
+        "itemSpec": "葱蒜姜",
+        "cookingTime": 100,
+        "spicy": 1,
+        "des": "吃的",
+        "gmtCreate": "2019-02-26 10:33:08",
+        "gmtModified": "2019-02-26 10:33:08",
+        "state": 0,
+        "stockNow": null,
+        "stockFrozen": null,
+        "recommendType": 0
+    }
+}
+   
+```
+`输出数据列表` 
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "id": 11,
+        "itemCate": "水产",
+        "itemName": "清蒸蟹",
+        "itemImg": "1123214",
+        "itemPrice": 100,
+        "itemWeight": 1000,
+        "itemSpec": "葱蒜姜",
+        "cookingTime": 100,
+        "spicy": 1,
+        "des": "吃的",
+        "gmtCreate": "2019-02-26 10:33:08",
+        "gmtModified": "2019-02-26 10:33:08",
+        "state": 0,
+        "stockNow": null,
+        "stockFrozen": null,
+        "recommendType": 0
+    }
+}
+```
+---
