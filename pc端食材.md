@@ -59,7 +59,7 @@
                 "state": 0,
                 "stockNow": 0,
                 "stockFrozen": 0
-                "recommendType": 0
+                "recommendType": {"newMenu":false," hotMenu":false}
             }
         ],
         "totalElement": 2
@@ -137,8 +137,7 @@
         "state": 0,
         "stockNow": 0,
         "stockFrozen": 0
-        "recommendType": 0
-              
+       "recommendType": {"newMenu":false," hotMenu":false}
     }
 }
    
@@ -187,7 +186,7 @@
 | cookingTime | int | 烹饪时长 | 否 |
 | spicy | int | 辣度参考 | 否 |
 | des |String | 详情描述 | 是 |
-| recommendType | String | 推荐类型（0：新品 1：推荐;","隔开 | 否 |
+| recommendType | String | 推荐类型(json类型 如：{"newMenu":false," hotMenu":false}) | 否 |
 | state | int | 状态（0：上架 -1：下架） | 否 |
 
 `输入数据示例`
@@ -320,7 +319,7 @@
         "state": 0,
         "stockNow": null,
         "stockFrozen": null,
-        "recommendType": 0
+        "recommendType": "{"newMenu":false," hotMenu":false}"
     }
 }
    
@@ -332,21 +331,21 @@
     "msg": "成功",
     "data": {
         "id": 11,
-        "itemCate": "水产",
-        "itemName": "清蒸蟹",
-        "itemImg": "1123214",
-        "itemPrice": 100,
-        "itemWeight": 1000,
-        "itemSpec": "葱蒜姜",
-        "cookingTime": 100,
-        "spicy": 1,
-        "des": "吃的",
-        "gmtCreate": "2019-02-26 10:33:08",
-        "gmtModified": "2019-02-26 10:33:08",
-        "state": 0,
-        "stockNow": null,
-        "stockFrozen": null,
-        "recommendType": 0
+        "itemCate": 食材分类
+        "itemName": 食材名称
+        "itemImg": 食材图片
+        "itemPrice": 价格
+        "itemWeight": 重量
+        "itemSpec": 配菜配料
+        "cookingTime": 烹饪时长
+        "spicy": 辣度参考
+        "des":详情描述
+        "gmtCreate":创建时间
+        "gmtModified": 修改时间
+        "state":状态
+        "stockNow": 当前库存
+        "stockFrozen": 冻结库存
+        "recommendType": 推荐类型
     }
 }
 ```
