@@ -188,47 +188,56 @@
 | des |String | 详情描述 | 是 |
 | recommendType | String | 推荐类型(json类型 如：{"newMenu":false," hotMenu":false}) | 否 |
 | state | int | 状态（0：上架 -1：下架） | 否 |
+| menuId | Long | 菜谱id | 否 |
+| stockNow | Int | 库存 | 否 |
+
 
 `输入数据示例`
 ```
 {
-	"itemCate":"水产"
-	"itemName":"清蒸蟹"
-	"itemImg":"1123214"
-	"itemPrice":100
-	"itemWeight":1000
-	"itemSpec":"葱蒜姜"
-	"cookingTime":100
+	"itemCate":"102"
+	"itemName":"红烧狮子头呀"
+	"itemImg":"1241"
+	"itemPrice":50
+	"itemWeight":50
+	"itemSpec":"肉"
+	"cookingTime":50
 	"spicy":1
-	"des":"吃的"
-	"recommendType":"0"
-	"state":0
+	"des":"红烧狮子头"
+	"recommendType":"{"newMenu":true,"hotMenu":false}"
+	"state":1
+	"menuId":35
+	"sortLevel":100
+	"stockNow":50
 	
 }
-```
-`输出数据示例` 
 ```
 {
     "code": 200,
     "msg": "成功",
     "data": {
-        "id": 11,
-        "itemCate": "水产",
-        "itemName": "清蒸蟹",
-        "itemImg": "1123214",
-        "itemPrice": 100,
-        "itemWeight": 1000,
-        "itemSpec": "葱蒜姜",
-        "cookingTime": 100,
+        "id": 359,
+        "itemCate": "102",
+        "itemName": "红烧狮子头呀",
+        "itemImg": "1241",
+        "itemPrice": 5000,
+        "itemWeight": 5000,
+        "itemSpec": "肉",
+        "cookingTime": 50,
         "spicy": 1,
-        "des": "吃的",
-        "gmtCreate": "2019-02-26 10:33:08",
-        "gmtModified": "2019-02-26 10:33:08",
-        "state": 0,
-        "stockNow": null,
-        "stockFrozen": null,
-        "recommendType": 0
+        "des": "红烧狮子头",
+        "gmtCreate": "2019-03-15 10:21:04",
+        "gmtModified": "2019-03-15 10:21:04",
+        "state": 1,
+        "stockNow": 50,
+        "stockFrozen": 50,
+        "recommendType": "{\"newMenu\":true,\"hotMenu\":false}",
+        "menuId": 35,
+        "sortLevel": 100,
+        "cateName": "家常小炒",
+        "salesTerritoryId": 1682
     }
+}
 }
    
 ```
