@@ -23,7 +23,60 @@
 	"keyWord":五花
 	
 }
-`
+   
+```
+`输出数据示例`
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "content": [
+            {
+                "itemImg": "123",
+                "gmtModified": "2019-02-27T06:58:38.000+0000",
+                "cookingTime": 232,
+                "gmtCreate": "2019-02-26T06:59:55.000+0000",
+                "spicy": 1,
+                "count": 2,
+                "itemWeight": 113300,
+                "recommendType": "{\"newMenu\":true,\"hotMenu\":true}",
+                "cateName": "",
+                "des": "",
+                "id": 14,
+                "itemName": "测试",
+                "itemPrice": 1135,
+                "sortLevel": 10055,
+                "itemCate": "101",
+                "itemSpec": "五花肉",
+                "state": 1,
+                "menuId": 35
+            },
+            {
+                "itemImg": "123",
+                "count": 2,
+                "recommendType": "{\"newMenu\":true,\"hotMenu\":true}",
+                "spicy": 0,
+                "cateName": "炖品",
+                "cookingTime": 1022,
+                "itemCate": "104",
+                "des": "",
+                "id": 15,
+                "itemWeight": 185000,
+                "gmtModified": "2019-03-12T05:53:37.000+0000",
+                "itemPrice": 2,
+                "gmtCreate": "2019-02-26T07:02:40.000+0000",
+                "state": 1,
+                "menuId": 35,
+                "sortLevel": 100556,
+                "itemSpec": "五花肉，八角，桂皮，草果",
+                "itemName": "红烧肉"
+            }
+        ],
+        "totalElement": 2
+    }
+}
+
    
 ```
 `输出数据列表` 
