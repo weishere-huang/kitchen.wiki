@@ -136,3 +136,69 @@
 }
 ```
 ---
+## 2、订单支付
+请求地址 :http://localhost:8861/api-order/order/orderPay
+
+请求类型：get
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|orderId|Long|订单id|否|
+
+
+
+
+`输入数据示例`
+```
+{
+	"orderId":11
+
+}
+```
+`输出数据示例` 
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "code": null,
+        "msg": null,
+        "subCode": null,
+        "subMsg": null,
+        "body": "alipay_sdk=alipay-sdk-java-3.3.2&app_id=2019011462937037&biz_content=%7B%22body%22%3A%22%E8%AE%A2%E5%8D%95%22%2C%22out_trade_no%22%3A%221552638248305%22%2C%22product_code%22%3A%22QUICK_MSECURITY_PAY%22%2C%22subject%22%3A%221552638248305%22%2C%22timeout_express%22%3A%2260m%22%2C%22total_amount%22%3A%2222.74%22%7D&charset=utf-8&format=json&method=alipay.trade.app.pay&notify_url=%22http%3A%2F%2Flocalhost%3A8764%2Fpay%2FalipayNotify&sign=ObGzqQ2QCSAauwIwDmdD5glVbaPY%2Fok9hgrrZZtsqWZI2T%2FPx1RCRhcIs%2FMdjFgY038YyfeVjfHGl4dvF9V6BYX4DXVdc8CD2zqEigr6XqehJIj4Vp%2FNTdUBLLyAFVGFNpbcE83GS6GFKSuo3G379pIzAeek2Hiwe24fvw7%2FfEz208l7Cm%2F%2FPzs1abk1zJQhZ92BadR7aDSlqQk3dytOkF4ttERI7y1CNQ%2FNRUlPPFXeojy37tQX22AcFlbTvqbN9Abw%2FYklW1%2FYcJGECloEABER24w34o80vJJUoWro%2Bxi1VaVrHFvp%2B8LsoxSEkUlSvgYTxib0W8r7HW9jmNYZwQ%3D%3D&sign_type=RSA2&timestamp=2019-03-15+16%3A38%3A28&version=1.0",
+        "params": null,
+        "outTradeNo": null,
+        "sellerId": null,
+        "totalAmount": null,
+        "tradeNo": null,
+        "success": true,
+        "errorCode": null
+    }
+}
+   
+```
+`输出数据列表` 
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "code": null,
+        "msg": null,
+        "subCode": null,
+        "subMsg": null,
+        "body": 支付宝返回信息
+        "params": null,
+        "outTradeNo": null,
+        "sellerId": null,
+        "totalAmount": null,
+        "tradeNo": null,
+        "success": true,
+        "errorCode": null
+    }
+}
+```
+---
+
