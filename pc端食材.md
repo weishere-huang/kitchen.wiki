@@ -367,3 +367,68 @@
 同上
 ```
 ---
+## 6、平台管理员食材列表
+请求地址 :http://localhost:8861/api-mall/mallManage/itemListOnAdmin
+
+请求类型：get
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|cate|String|食材分类 -2时查询全部分类|否|
+|state|int|食材状态 -2时查询全部状态|否|
+|name|String|食材名称或供应商名称|是|
+|page|int |分页数|是|
+|size|int|页面显示条数|是|
+
+`输入数据示例`
+```
+{
+	"cate":"-2"
+	"state":-1
+	"name":"一号"
+
+}
+```
+`输出数据示例` 
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "content": [
+            {
+                "id": 453,
+                "itemCate": "102",
+                "itemName": "鱼香肉丝",
+                "itemImg": "http://192.168.1.104:8080/kitchenimg/2019/03/14/6199a132474e4049a7f73ab97fd94bee.jpg",
+                "itemPrice": 40000,
+                "itemWeight": 50000,
+                "itemSpec": "猪肉、胡萝卜、莴笋",
+                "cookingTime": 5,
+                "spicy": 3,
+                "des": "好吃不贵",
+                "gmtCreate": "2019-03-18 11:32:01",
+                "gmtModified": "2019-03-19 10:19:54",
+                "state": 1,
+                "stockNow": 999,
+                "stockFrozen": 999,
+                "recommendType": "{\"newMenu\":true,\"hotMenu\":true}",
+                "menuId": 47,
+                "sortLevel": 1000,
+                "cateName": "家常小炒",
+                "salesTerritoryId": 1682,
+                "salesTerritoryName": "一号供应商"
+            }
+        ],
+        "totalElement": 1
+    }
+}
+   
+```
+`输出数据列表` 
+```
+同上
+```
+---
