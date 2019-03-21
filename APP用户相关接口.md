@@ -192,3 +192,82 @@
 }
    
 ```
+
+## 7、修改手机号
+请求地址 :http://localhost:8861/api-sso/user/changePhone
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|id| Long|用户ID|否|
+|oldPhone| String|旧手机号|否|
+|newPhone| String|新手机号|否|
+|oldCode| String|旧验证码|否|
+|newCode| String|新验证码|否|
+
+`输入数据示例`
+```
+{
+	"id":25
+	"oldPhone":"13300000000"
+	"newPhone":"13300000001"
+	"oldCode":"100100"
+	"newCode":"100101"
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":{
+	"userName":"13300000001",
+	"phone":"13300000001",
+	"email":null,
+	"password":null,
+	"state":null,
+	"headImg":"12412",
+	"nickName":"214124",
+	"fullName":"1231",
+	"gender":1,
+	"birthday":"2019-03-21",
+	"userId":25
+	}
+}
+   
+```
+
+
+## 8、修改密码
+请求地址 :http://localhost:8861/api-sso/user/updatePwd
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|id| Long|用户ID|否|
+|oldPwd| String|旧密码|否|
+|newPwd| String|新密码|否|
+
+`输入数据示例`
+```
+{
+	"id":25
+	"oldPwd":"123456"
+	"newPwd":"1234567"
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":null
+}
+   
+```
