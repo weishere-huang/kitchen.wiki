@@ -271,3 +271,123 @@
 }
    
 ```
+
+## 9、禁用用户
+请求地址 :http://localhost:8861/api-sso/user/forbiddenUser
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|userId| Long|用户ID|否|
+
+
+`输入数据示例`
+```
+{
+	"userId":25
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":{
+	"userName":"13300000001",
+	"phone":"13300000001",
+	"email":null,
+	"password":null,
+	"state":1,
+	"headImg":"12412",
+	"nickName":"214124",
+	"fullName":"1231",
+	"gender":1,
+	"birthday":"2019-03-21",
+	"userId":25
+	}
+}
+   
+```
+
+## 10、删除用户
+请求地址 :http://localhost:8861/api-sso/user/deleteUser
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|userId| Long|用户ID|否|
+
+
+`输入数据示例`
+```
+{
+	"userId":25
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":{
+	"userName":"13300000001",
+	"phone":"13300000001",
+	"email":null,
+	"password":null,
+	"state":-1,
+	"headImg":"12412",
+	"nickName":"214124",
+	"fullName":"1231",
+	"gender":1,
+	"birthday":"2019-03-21",
+	"userId":25
+	}
+}
+   
+```
+
+## 11、启用用户
+请求地址 :http://localhost:8861/api-sso/user/startUse
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|userId| Long|用户ID|否|
+
+
+`输入数据示例`
+```
+{
+	"userId":25
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":{
+	"userName":"13300000001",
+	"phone":"13300000001",
+	"email":null,
+	"password":null,
+	"state":0,
+	"headImg":"12412",
+	"nickName":"214124",
+	"fullName":"1231",
+	"gender":1,
+	"birthday":"2019-03-21",
+	"userId":25
+	}
+}
+   
+```
