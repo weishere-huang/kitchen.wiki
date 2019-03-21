@@ -24,19 +24,116 @@
 {
   "code":200,
    "msg":"成功",
-   "data{
-		"userName":"13300000000",
-		"phone":"13300000000",
-		"email":null,
-		"password":null,
-		"state":null,
-		"headImg":"12412",
-		"nickName":"214124",
-		"fullName":"1231",
-		"gender":1,
-		"birthday":"2019-03-21",
-		"userId":25
-		}
-     }
+   "data":{
+	"userName":"13300000000",
+	"phone":"13300000000",
+	"email":null,
+	"password":null,
+	"state":null,
+	"headImg":"12412",
+	"nickName":"214124",
+	"fullName":"1231",
+	"gender":1,
+	"birthday":"2019-03-21",
+	"userId":25
+	}
+}
+   
+```
+
+## 2、获取token
+请求地址 :http://localhost:8861/api-sso/user/getToken
+
+请求类型：get
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|key| String|用户名或手机号|否|
+
+`输入数据示例`
+```
+{
+	"key":13300000000
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":"A/pj51pd2oo="
+}
+   
+```
+
+## 3、获取验证码
+请求地址 :http://localhost:8861/api-sso/user/forgetPwdVerifyCode
+
+请求类型：get
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|phone| String|手机号|否|
+
+`输入数据示例`
+```
+{
+	"phone":13300000000
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":"100100"
+}
+   
+```
+
+## 4、忘记密码
+请求地址 :http://localhost:8861/api-sso/user/forgetPwd
+
+请求类型：get
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|phone| String|手机号|否|
+|newPassword| String|新密码|否|
+|verifyCode| String|验证码|否|
+
+`输入数据示例`
+```
+{
+	"phone":"13300000000"
+        "newPassword":"123456"
+        "verifyCode":"100100"
+}
+```
+`输出数据示例` 
+```
+{
+  "code":200,
+   "msg":"成功",
+   "data":{
+	"userName":"13300000000",
+	"phone":"13300000000",
+	"email":null,
+	"password":null,
+	"state":null,
+	"headImg":"12412",
+	"nickName":"214124",
+	"fullName":"1231",
+	"gender":1,
+	"birthday":"2019-03-21",
+	"userId":25
+	}
+}
    
 ```
