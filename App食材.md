@@ -112,3 +112,42 @@
 }
 ```
 ---
+## 2、购物车内食材价格
+请求地址 :http://localhost:8861/api-mall/mallManage/moneySum
+
+请求类型：get
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|itemIds|String|食材id字符串，","隔开|否|
+
+
+`输入数据示例`
+```
+{
+	"itemIds":"983,924,904"
+
+}
+```
+`输出数据示例` 
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "total": 16480,
+        "shippingFee": 0,
+        "subtotal": 16480
+    }
+}
+   
+```
+`输出数据列表` 
+```
+         "total": 合计
+        "shippingFee": 运费
+        "subtotal": 小计
+```
+---
