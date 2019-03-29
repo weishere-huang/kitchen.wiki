@@ -179,3 +179,111 @@
 }
 ```
 ---
+
+
+---
+## 3、用户列表
+请求地址 :http://localhost:8861/api-user/userInfo/listUserInfo
+
+请求类型：get
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+|state|Integer|用户状态（默认-1）|是|
+|keyWord|String|模糊查询关键字（支持用户名和手机号）|是|
+|page|int|分页数|是|
+|size|int|分页条数|是|
+
+
+`输入数据示例`
+```
+{
+	"page"1，
+        "size":5
+}
+```
+`输出数据示例` 
+```
+{
+    "code": 200,
+    "msg": "成功",
+    "data": {
+        "content": [
+            {
+                "id": 88,
+                "userId": 276,
+                "headImg": null,
+                "nickName": "默认昵称",
+                "fullName": null,
+                "gender": null,
+                "birthday": null,
+                "gmtCreate": "2019-03-27 00:00:00",
+                "gmtModified": "2019-03-27 09:55:58",
+                "state": 1,
+                "phone": "13525843355",
+                "newlyLoginTime": "2019-03-28 09:28:22"
+            },
+            {
+                "id": 86,
+                "userId": 69,
+                "headImg": null,
+                "nickName": "默认昵称",
+                "fullName": null,
+                "gender": null,
+                "birthday": null,
+                "gmtCreate": "2019-03-26 00:00:00",
+                "gmtModified": "2019-03-26 10:40:19",
+                "state": 0,
+                "phone": "15825869563",
+                "newlyLoginTime": "2019-03-26 10:40:19"
+            },
+            {
+                "id": 87,
+                "userId": 72,
+                "headImg": null,
+                "nickName": "默认昵称",
+                "fullName": null,
+                "gender": null,
+                "birthday": null,
+                "gmtCreate": "2019-03-26 00:00:00",
+                "gmtModified": "2019-03-26 10:48:07",
+                "state": 0,
+                "phone": "13325826699",
+                "newlyLoginTime": "2019-03-26 10:50:44"
+            },
+            {
+                "id": 83,
+                "userId": 30,
+                "headImg": null,
+                "nickName": "默认昵称",
+                "fullName": null,
+                "gender": null,
+                "birthday": null,
+                "gmtCreate": "2019-03-25 00:00:00",
+                "gmtModified": "2019-03-25 13:37:04",
+                "state": 0,
+                "phone": "15928121591",
+                "newlyLoginTime": "2019-03-25 15:10:11"
+            },
+            {
+                "id": 84,
+                "userId": 31,
+                "headImg": null,
+                "nickName": "默认昵称",
+                "fullName": null,
+                "gender": null,
+                "birthday": null,
+                "gmtCreate": "2019-03-25 00:00:00",
+                "gmtModified": "2019-03-25 18:11:03",
+                "state": 0,
+                "phone": "18582870825",
+                "newlyLoginTime": "2019-03-25 18:11:03"
+            }
+        ],
+        "totalElement": 6
+    }
+}
+```
+---
