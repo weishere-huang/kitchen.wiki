@@ -238,48 +238,6 @@
                 "state": 0,
                 "phone": "15825869563",
                 "newlyLoginTime": "2019-03-26 10:40:19"
-            },
-            {
-                "id": 87,
-                "userId": 72,
-                "headImg": null,
-                "nickName": "默认昵称",
-                "fullName": null,
-                "gender": null,
-                "birthday": null,
-                "gmtCreate": "2019-03-26 00:00:00",
-                "gmtModified": "2019-03-26 10:48:07",
-                "state": 0,
-                "phone": "13325826699",
-                "newlyLoginTime": "2019-03-26 10:50:44"
-            },
-            {
-                "id": 83,
-                "userId": 30,
-                "headImg": null,
-                "nickName": "默认昵称",
-                "fullName": null,
-                "gender": null,
-                "birthday": null,
-                "gmtCreate": "2019-03-25 00:00:00",
-                "gmtModified": "2019-03-25 13:37:04",
-                "state": 0,
-                "phone": "15928121591",
-                "newlyLoginTime": "2019-03-25 15:10:11"
-            },
-            {
-                "id": 84,
-                "userId": 31,
-                "headImg": null,
-                "nickName": "默认昵称",
-                "fullName": null,
-                "gender": null,
-                "birthday": null,
-                "gmtCreate": "2019-03-25 00:00:00",
-                "gmtModified": "2019-03-25 18:11:03",
-                "state": 0,
-                "phone": "18582870825",
-                "newlyLoginTime": "2019-03-25 18:11:03"
             }
         ],
         "totalElement": 6
